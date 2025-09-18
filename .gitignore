@@ -1,0 +1,8 @@
+# Игнорирование каталога /tmp
+tmp/
+# Игнорирование файлов в конце _old, _backup
+*.*_old
+*.*_backup
+# Игнорирование файлов Thumbs.db и .DS_Store
+Thumbs.db
+.DS_Store
